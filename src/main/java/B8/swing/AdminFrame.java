@@ -1,6 +1,7 @@
 package B8.swing;
 
 import B7.dao.AccountDAO;
+import B7.dao.AuthDAO;
 import B7.entity.Account;
 
 import javax.swing.*;
@@ -9,7 +10,7 @@ import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.util.ArrayList;
 
-public class    AdminFrame extends JFrame {
+public class AdminFrame extends JFrame {
 
     private JTable table;
     private DefaultTableModel tableModel;
@@ -232,7 +233,7 @@ public class    AdminFrame extends JFrame {
         }
 
         Account newAcc = new Account(0, username, password, firstName, lastName);
-        boolean ok = new B7.dao.AuthDAO().register(newAcc);
+        boolean ok = AuthDAO.register(newAcc);
 
         if (ok) {
             JOptionPane.showMessageDialog(this,
