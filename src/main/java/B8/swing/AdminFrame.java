@@ -1,8 +1,8 @@
 package B8.swing;
 
-import B7.dao.AccountDAO;
-import B7.dao.AuthDAO;
-import B7.entity.Account;
+import B8.dao.AccountDAO;
+import B8.dao.AuthDAO;
+import B8.entity.Account;
 
 import javax.swing.*;
 import javax.swing.event.ListSelectionEvent;
